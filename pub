@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeunes Tunisiens finalistes en Robotique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Les jeunes Tunisiens en finale mondiale de robotique en Russie 🇹🇳</h1>
+
+        <img src="image.jpg"Drapeau de la Tunisie" class="flag">
+        
+    </header>
+
+    <section class="hero">
+       
+        <video controls autoplay muted  class="hero-video">
+        <source src="VIDEO2.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-text">
+            <h2>Une fierté nationale !</h2>
+            <p>Les champions tunisiens de robotique de combat, membres de l’équipe BlackShark, sont revenus au pays ce mardi 21 octobre, après avoir accompli un exploit historique : leur qualification pour la finale mondiale du championnat “Battle of Robots 2025”, qui se tiendra le 21 décembre prochain à Moscou, en Russie.
+
+Composée de cinq ingénieurs tunisiens talentueux (Abdelsalem Jarray, Oussema Bezzayouch, Ahmed Hamdi, Ahmed Chaabbi et Abdessattar Belhassen) 
+<details>
+    <summary>Lire plus...</summary>
+<p> la BlackShark Team devient ainsi la première équipe arabe et africaine à atteindre la finale de cette prestigieuse compétition d’ingénierie et de robotique.
+
+La Battle of Robots, considérée comme le plus grand championnat mondial de robots de combat, réunit chaque année les meilleures équipes issues de plus de dix pays, dont l’Inde, la Chine, le Brésil, l’Iran, la Biélorussie et le Kazakhstan. L’édition 2025 a sélectionné 112 équipes parmi plus de 300 candidatures, dont 64 dans la catégorie lourde des 110 kg où concourt l’équipe tunisienne.
+
+Cette performance exceptionnelle témoigne du savoir-faire technologique et du potentiel scientifique de la jeunesse tunisienne dans des domaines de pointe tels que la mécatronique, l’intelligence artificielle et la robotique avancée.
+
+L’Ordre des Ingénieurs Tunisiens (OIT) a salué cette réalisation, la qualifiant de « fierté nationale » et d’illustration du rôle stratégique de l’ingénierie dans le développement économique et scientifique de la Tunisie.
+
+L’équipe BlackShark appelle à un soutien national accru, notamment en matière d’équipement et d’accompagnement technique, pour parfaire sa préparation avant la finale mondiale de Moscou.</p>
+</details>
+</p>
+        </div>
+    </section>
+
+  <section class="support">
+    <h2>Aidons nos jeunes Tunisiens à réaliser leur rêve de robotique 🤖🇹🇳</h2>
+
+    <p>
+        La qualification des jeunes Tunisiens à la finale mondiale de robotique en Russie est une immense fierté nationale. 
+        Ces élèves passionnés représentent la créativité, la persévérance et l’intelligence de notre jeunesse. 
+        Mais pour transformer ce rêve en succès, ils ont besoin de soutien matériel, moral et technique.
+    </p>
+
+    <p>
+        Le premier moyen d’aide est le <strong>soutien matériel et financier</strong>. 
+        Les compétitions internationales exigent des ressources importantes : pièces électroniques, outils, logiciels, frais de voyage et d’hébergement. 
+        Une petite contribution, un partenariat ou un don de matériel peut aider une équipe entière à progresser et à défendre dignement les couleurs de la Tunisie.
+    </p>
+
+    <p>
+        Le deuxième type de soutien concerne <strong>l’encadrement et le mentorat</strong>. 
+        Les enseignants, ingénieurs et passionnés de technologie peuvent partager leurs connaissances, organiser des ateliers ou aider les élèves à améliorer leurs robots. 
+        Cet accompagnement donne confiance aux jeunes et renforce leurs compétences pratiques et leur esprit d’équipe.
+    </p>
+
+    <p>
+        Il est aussi essentiel de <strong>valoriser leurs efforts</strong> à travers les médias, les écoles et les réseaux sociaux. 
+        Parler de leurs réussites, publier des photos et des vidéos, ou encore organiser des expositions permet d’encourager d’autres jeunes à s’intéresser à la robotique et aux sciences.
+    </p>
+
+    <p>
+        Enfin, il faut <strong>créer un environnement favorable à l’innovation</strong>. 
+        Des clubs de robotique, des concours régionaux, et un meilleur accès aux équipements peuvent transformer les talents en véritables ingénieurs de demain. 
+        Ces jeunes ne représentent pas seulement leur école, mais tout un pays qui croit en son avenir.
+    </p>
+
+    <p>
+        Ensemble, nous pouvons leur donner les moyens de réussir. 
+        Soutenons-les dans cette aventure passionnante et faisons briller la Tunisie sur la scène mondiale de la robotique !
+    </p>
+</section>
+<div class="donation-center">
+    <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.cha9a9a.tn%2Ffund%2Fdetail%2F559264%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExVG1MOXo4MnpwV3RzdjJNRAEefZvoFPIZOLP6jdRzPoVbp10TKAWJjS9V_8dhkNcrDlAz3p5bQrl9IAwONDE_aem_oGPtauTTkJO6B3-WAWxzmg&h=AT1GWKF2K4Irww3zAz39xVcWI3ap5OY12RNQUpS4PQGsaPq9FMp2L2HjHeehRptsHSmg5lcQDD6BVec7CoYHxugyJCDqnzzWrXgHgqL-dIoqOdP_Lw9VFY3vJc3VYy71ebCG7WO4315SLODT8A&__tn__=-UK-R&c[0]=AT0QM16A0QW67TNgi1_oNAeLUmUCD2h_Hr4lUVZ_ReKaVyyHP4_gWSuyt4SmSHPF17h7B-EsMsDIXh81gItZUBz58dmxvEpougmEX-b3KNKFoa7Crte6WFk2rSimmfBIAX-U373IUoOZ8g-ps872OIshpVpGzu8WK8Z3CbK6k50Qirj8Zx55fMhBcGCLO9ZjryDGeqAFBJN_fyCb2UJahUgLbOf3uw" class="donation-btn">Faire un don 🇹🇳</a>
+</div>
+
+
+<footer>
+        <p>© 2025 — Soutenons nos jeunes talents tunisiens en robotique 🇹🇳</p>
+    </footer>
+</body>
+</html>
